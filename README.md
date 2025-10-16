@@ -7,7 +7,7 @@ This server accepts audio recordings from the frontend and returns a mock score 
 
 ## ✨ Features
 - Accepts audio file uploads via `multer`
-- Returns mock scores and feedback (randomly generated, range 18–30)
+- Returns mock scores and feedback (randomly generated, range 0–30)
 - CORS enabled for frontend integration
 - Planned features:
   - Real-time speech scoring API
